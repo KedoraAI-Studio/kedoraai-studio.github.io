@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="How to ask Kedora AI to delete data from your Threads account.">
+  <title>Delete Threads Data - Kedora AI Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Kedora AI Studio home">
+        <span class="brand-mark">K</span>
+        <span class="brand-name">Kedora <span class="accent">AI Studio</span></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy-policy.html">Privacy</a>
+        <a href="terms-of-service.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container content-narrow">
+        <p class="eyebrow">Kedora AI and Threads</p>
+        <h1 id="title">Delete your Threads data</h1>
+        <p class="lead" id="lead">Ask us to delete the information Kedora AI holds from your Threads account.</p>
+      </div>
+    </section>
+
+    <section class="page-content">
+      <div class="container content-narrow">
+
+        <div class="policy-block">
+          <h2>Send a request</h2>
+          <div class="callout">
+            <p><strong>Email:</strong> <a class="contact-email" href="mailto:kedoraai.official@gmail.com?subject=Threads%20Data%20Deletion%20Request">kedoraai.official@gmail.com</a></p>
+            <p><strong>Subject:</strong> Threads Data Deletion Request</p>
+            <p><strong>Include:</strong> your Threads username. Never send your password or a sign-in code.</p>
+          </div>
+        </div>
+
+        <div class="policy-block">
+          <h2>What this covers</h2>
+          <ul>
+            <li>Your Threads account ID and username.</li>
+            <li>The access key that let Kedora AI use your account.</li>
+            <li>Records of posts that Kedora AI prepared or sent for you.</li>
+          </ul>
+          <p>Posts on Threads itself are not deleted by this request. Delete those in Threads.</p>
+        </div>
+
+        <div class="policy-block">
+          <h2>What happens next</h2>
+          <p>We may ask you to confirm that the account is yours. We aim to answer within 30 days and will tell you when the deletion is done. See our <a href="data-deletion.html">Data Deletion Instructions</a> for the full process and what we may need to keep.</p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand">
+          <span class="brand-mark">K</span>
+          <span class="brand-name">Kedora <span class="accent">AI Studio</span></span>
+        </div>
+        <p class="footer-text">AI-powered content creation and publishing workflows.</p>
+      </div>
+      <div class="footer-links">
+        <p class="footer-label">Company</p>
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-links">
+        <p class="footer-label">Legal</p>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="data-deletion.html">Data Deletion</a>
+        <a href="threads-uninstall.html">Remove Threads Access</a>
+        <a href="threads-delete.html">Delete Threads Data</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Kedora AI Studio. All rights reserved.</p>
+      <p>Contact: <a href="mailto:kedoraai.official@gmail.com">kedoraai.official@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.menu-toggle');
+      var nav = document.getElementById('site-nav');
+      if (!btn || !nav) return;
+      btn.addEventListener('click', function () {
+        var open = nav.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    })();
+  </script>
+</body>
+</html>
