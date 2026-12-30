@@ -2,340 +2,183 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Learn AI agents, MCP and everyday AI in simple language. Free videos and picture lessons in Hindi, English, Nepali and Spanish, made with Kedora AI Studio.">
-  <title>Kedora AI - Learn AI in simple language</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kedora AI: understand AI, question AI, use AI wisely</title>
+  <meta name="description" content="Free videos and picture lessons about AI agents, MCP and everyday AI, in simple language. Try an agent yourself and decide when to stop it.">
+  <meta name="theme-color" content="#050a1f">
   <link rel="canonical" href="https://kedoraai-studio.github.io/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Kedora AI - Learn AI in simple language">
-  <meta property="og:description" content="Understand AI. Question AI. Use AI wisely. Free videos and picture lessons.">
+  <meta property="og:site_name" content="Kedora AI">
+  <meta property="og:title" content="Kedora AI: understand AI, question AI, use AI wisely">
+  <meta property="og:description" content="Free videos and picture lessons about AI agents, MCP and everyday AI, in simple language. Try an agent yourself and decide when to stop it.">
   <meta property="og:url" content="https://kedoraai-studio.github.io/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <meta property="og:image" content="https://kedoraai-studio.github.io/art/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="art/icon.png">
+  <link rel="apple-touch-icon" href="art/touch.png">
+  <link rel="preload" href="fonts/anek.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav">
-      <a class="brand" href="index.html" aria-label="Kedora AI Studio home">
-        <span class="brand-mark">K</span>
-        <span class="brand-name">Kedora <span class="accent">AI Studio</span></span>
-      </a>
-      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
-        <span></span><span></span><span></span>
-      </button>
-      <nav id="site-nav" class="site-nav">
-        <a href="index.html" class="active">Home</a>
-        <a href="#videos">Videos</a>
-        <a href="#shorts">Shorts</a>
-        <a href="#lessons">Lessons</a>
+<!-- top -->
+  <a class="skip" href="#main">Go to the content</a>
+  <header class="head">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Kedora AI, home"><img src="art/logo.png" alt="" width="48" height="48"><span>KEDORA <span class="cyan">AI</span></span></a>
+      <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="videos.html">Videos</a>
+        <a href="lessons.html">Lessons</a>
+        <a href="words.html">AI words</a>
+        <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
-        <a href="privacy-policy.html">Privacy</a>
-        <a href="terms-of-service.html">Terms</a>
+        <a class="btn" href="https://www.youtube.com/@kedoraai?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
       </nav>
     </div>
   </header>
+<!-- /top -->
+<main id="main">
+    <section class="open">
+      <div class="wrap">
+        <div>
+          <h1><span>Understand AI.</span><span>Question AI.</span><span>Use AI wisely.</span></h1>
+          <p class="lead">Kedora explains AI agents and everyday AI in simple language, with real projects that also show what goes wrong.</p>
+          <div class="row"><a class="btn" href="videos.html">Watch free videos</a><a class="btn plain" href="#try">Test an AI agent</a></div>
+        </div>
+        <img class="art" src="art/hero.webp" width="1088" height="1088" alt="A small white robot holds a glowing golden sphere" fetchpriority="high">
+      </div>
+      <div class="horizon" aria-hidden="true"></div>
+    </section>
 
-  <main>
-    <section class="hero">
-      <div class="container">
-        <div class="hero-copy">
-          <h1>Understand AI. Question AI. <span class="accent">Use AI wisely.</span></h1>
-          <p class="lead">Kedora explains AI agents, MCP and everyday AI in simple language, with real projects and honest limits. Free videos in Hindi, English, Nepali and Spanish.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="https://www.youtube.com/@kedoraai?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
-            <a class="btn btn-secondary" href="https://www.instagram.com/kedoraaiworld/" target="_blank" rel="noopener">Instagram</a>
-            <a class="btn btn-secondary" href="https://www.facebook.com/KedoraAI/" target="_blank" rel="noopener">Facebook</a>
-            <a class="btn btn-secondary" href="https://www.threads.com/@kedoraaiworld" target="_blank" rel="noopener">Threads</a>
+    <section class="band" id="try">
+      <div class="wrap">
+        <div class="top"><div><h2>The agent works. You decide.</h2><p class="lead">Give it a job, watch each step, then allow it or stop it. Some of these jobs go wrong. Can you see which?</p></div></div>
+        <div class="desk">
+          <div class="jobs"><p>Choose a job</p>
+            <button class="job" type="button" aria-pressed="false">Answer a customer<i></i></button>
+            <button class="job" type="button" aria-pressed="false">Buy a train ticket<i></i></button>
+            <button class="job" type="button" aria-pressed="false">Read a web page<i></i></button>
+            <button class="job" type="button" aria-pressed="false">Sort holiday photos<i></i></button>
+            <p class="score" role="status"></p>
+          </div>
+          <div class="screen">
+            <ol class="log" aria-live="polite"></ol>
+            <div class="ask" hidden></div>
+            <noscript><p>This example needs JavaScript. The <a href="videos.html">videos</a> work without it.</p></noscript>
           </div>
         </div>
-<!-- first -->
-          <a class="video video-big" href="https://youtu.be/RIlNWAq46aM" target="_blank" rel="noopener">
-            <span class="cover"><img src="img/v-RIlNWAq46aM.jpg" alt="" width="960" height="540"></span>
-            <span class="video-text">
-            <p class="eyebrow">Start here</p><h2>What Is MCP? How Its Works?</h2><small><span class="play" aria-hidden="true"></span>3:09</small></span>
-          </a>
-<!-- /first -->
+        <p class="small">These are written examples to practise with. No real AI runs here, and nothing you click is sent anywhere.</p>
       </div>
     </section>
 
-    <section id="videos" class="section">
-      <div class="container">
-        <div class="section-head"><h2>Newest videos</h2><p class="section-lead">Full lessons and projects. They open on YouTube.</p></div>
-        <div class="video-grid">
-<!-- videos -->
-          <a class="video" href="https://youtu.be/SB5O-23WuA0" target="_blank" rel="noopener">
-            <span class="cover"><img src="img/v-SB5O-23WuA0.jpg" alt="" width="960" height="540" loading="lazy"></span>
-            <span class="video-text"><h3>AI Agents Tricked: One Fake Message Cost 80,000 Rupees</h3><small><span class="play" aria-hidden="true"></span>English · 5:48</small></span>
-          </a>
-          <a class="video" href="https://youtu.be/qblPRjJbGKY" target="_blank" rel="noopener">
-            <span class="cover"><img src="img/v-qblPRjJbGKY.jpg" alt="" width="960" height="540" loading="lazy"></span>
-            <span class="video-text"><h3>Crashed AI Agents. They Continued (LangGraph Project)</h3><small><span class="play" aria-hidden="true"></span>Hindi · 7:32</small></span>
-          </a>
-          <a class="video" href="https://youtu.be/3_7HW2UK8kQ" target="_blank" rel="noopener">
-            <span class="cover"><img src="img/v-3_7HW2UK8kQ.jpg" alt="" width="960" height="540" loading="lazy"></span>
-            <span class="video-text"><h3>LangGraph vs CrewAI: Same Job, 10 Real Races</h3><small><span class="play" aria-hidden="true"></span>Hindi · 7:00</small></span>
-          </a>
-          <a class="video" href="https://youtu.be/uE2f7s0FM-g" target="_blank" rel="noopener">
-            <span class="cover"><img src="img/v-uE2f7s0FM-g.jpg" alt="" width="960" height="540" loading="lazy"></span>
-            <span class="video-text"><h3>Mi IA pidió 900 jabones: construya un proyecto real con MCP (español)</h3><small><span class="play" aria-hidden="true"></span>Spanish · 30:10</small></span>
-          </a>
-          <a class="video" href="https://youtu.be/1Md1AMksyeo" target="_blank" rel="noopener">
-            <span class="cover"><img src="img/v-1Md1AMksyeo.jpg" alt="" width="960" height="540" loading="lazy"></span>
-            <span class="video-text"><h3>MCP Real Project: I Tricked an AI Agent Into Buying 900 Soaps</h3><small><span class="play" aria-hidden="true"></span>English · 30:12</small></span>
-          </a>
-          <a class="video" href="https://youtu.be/Q0jHjGKdaXk" target="_blank" rel="noopener">
-            <span class="cover"><img src="img/v-Q0jHjGKdaXk.jpg" alt="" width="960" height="540" loading="lazy"></span>
-            <span class="video-text"><h3>क्या AI गलत बिल पकड़ सकता है? AI एजेंट और थ्री-वे मैच, आसान हिंदी में</h3><small><span class="play" aria-hidden="true"></span>Hindi · 2:54</small></span>
-          </a>
-          <a class="video" href="https://youtu.be/JJV_oGkp_f0" target="_blank" rel="noopener">
-            <span class="cover"><img src="img/v-JJV_oGkp_f0.jpg" alt="" width="960" height="540" loading="lazy"></span>
-            <span class="video-text"><h3>Can AI Catch a Wrong Invoice? AI Agent and Three-Way Match Explained</h3><small><span class="play" aria-hidden="true"></span>English · 2:20</small></span>
-          </a>
-          <a class="video" href="https://youtu.be/GqXaAu6rUVw" target="_blank" rel="noopener">
-            <span class="cover"><img src="img/v-GqXaAu6rUVw.jpg" alt="" width="960" height="540" loading="lazy"></span>
-            <span class="video-text"><h3>दिन ३ · वेक्टर डेटाबेस को समझें | Hindi | AI Ready</h3><small><span class="play" aria-hidden="true"></span>Hindi · 4:06</small></span>
-          </a>
-<!-- /videos -->
+    <section class="band light" id="start">
+      <div class="wrap">
+        <div class="top"><div><h2>New to AI? Watch these in order</h2><p class="lead">From “what is AI” to a real project in which an agent is tricked.</p></div></div>
+        <ol class="path">
+<!-- path -->
+<li><a class="video" href="https://youtu.be/PH4v0JqltRo" target="_blank" rel="noopener"><span class="cover"><img src="img/v-PH4v0JqltRo.webp" alt="" width="800" height="450" loading="lazy"></span><h3>AI क्या है और कैसे काम करता है? | Artificial Intelligence</h3><small><span class="play" aria-hidden="true"></span>Hindi · 5:33</small></a></li>
+<li><a class="video" href="https://youtu.be/q15l0oXHAiY" target="_blank" rel="noopener"><span class="cover"><img src="img/v-q15l0oXHAiY.webp" alt="" width="800" height="450" loading="lazy"></span><h3>How LLM works?</h3><small><span class="play" aria-hidden="true"></span>Hindi · 5:31</small></a></li>
+<li><a class="video" href="https://youtu.be/EnQoTFAPVI4" target="_blank" rel="noopener"><span class="cover"><img src="img/v-EnQoTFAPVI4.webp" alt="" width="800" height="450" loading="lazy"></span><h3>What Is Agentic AI? ?</h3><small><span class="play" aria-hidden="true"></span>Hindi · 2:47</small></a></li>
+<li><a class="video" href="https://youtu.be/RIlNWAq46aM" target="_blank" rel="noopener"><span class="cover"><img src="img/v-RIlNWAq46aM.webp" alt="" width="800" height="450" loading="lazy"></span><h3>What Is MCP? How Its Works?</h3><small><span class="play" aria-hidden="true"></span>English · 3:09</small></a></li>
+<li><a class="video" href="https://youtu.be/1Md1AMksyeo" target="_blank" rel="noopener"><span class="cover"><img src="img/v-1Md1AMksyeo.webp" alt="" width="800" height="450" loading="lazy"></span><h3>MCP Real Project: I Tricked an AI Agent Into Buying 900 Soaps</h3><small><span class="play" aria-hidden="true"></span>English · 30:12</small></a></li>
+<!-- /path -->
+        </ol>
+      </div>
+    </section>
+
+    <section class="band" id="videos">
+      <div class="wrap">
+        <div class="top"><h2>Newest videos</h2><a class="all" href="videos.html">See all videos</a></div>
+        <div class="grid">
+<!-- newest -->
+          <a class="video" href="https://youtu.be/SB5O-23WuA0" target="_blank" rel="noopener"><span class="cover"><img src="img/v-SB5O-23WuA0.webp" alt="" width="800" height="450" loading="lazy"></span><h3>AI Agents Tricked: One Fake Message Cost 80,000 Rupees</h3><small><span class="play" aria-hidden="true"></span>English · 5:48</small></a>
+          <a class="video" href="https://youtu.be/qblPRjJbGKY" target="_blank" rel="noopener"><span class="cover"><img src="img/v-qblPRjJbGKY.webp" alt="" width="800" height="450" loading="lazy"></span><h3>Crashed AI Agents. They Continued (LangGraph Project)</h3><small><span class="play" aria-hidden="true"></span>English · 7:32</small></a>
+          <a class="video" href="https://youtu.be/3_7HW2UK8kQ" target="_blank" rel="noopener"><span class="cover"><img src="img/v-3_7HW2UK8kQ.webp" alt="" width="800" height="450" loading="lazy"></span><h3>LangGraph vs CrewAI: Same Job, 10 Real Races</h3><small><span class="play" aria-hidden="true"></span>English · 7:00</small></a>
+          <a class="video" href="https://youtu.be/uE2f7s0FM-g" target="_blank" rel="noopener"><span class="cover"><img src="img/v-uE2f7s0FM-g.webp" alt="" width="800" height="450" loading="lazy"></span><h3>Mi IA pidió 900 jabones: construya un proyecto real con MCP (español)</h3><small><span class="play" aria-hidden="true"></span>Spanish · 30:10</small></a>
+          <a class="video" href="https://youtu.be/1Md1AMksyeo" target="_blank" rel="noopener"><span class="cover"><img src="img/v-1Md1AMksyeo.webp" alt="" width="800" height="450" loading="lazy"></span><h3>MCP Real Project: I Tricked an AI Agent Into Buying 900 Soaps</h3><small><span class="play" aria-hidden="true"></span>English · 30:12</small></a>
+          <a class="video" href="https://youtu.be/Q0jHjGKdaXk" target="_blank" rel="noopener"><span class="cover"><img src="img/v-Q0jHjGKdaXk.webp" alt="" width="800" height="450" loading="lazy"></span><h3>क्या AI गलत बिल पकड़ सकता है? AI एजेंट और थ्री-वे मैच, आसान हिंदी में</h3><small><span class="play" aria-hidden="true"></span>Hindi · 2:54</small></a>
+<!-- /newest -->
         </div>
-        <p class="more"><a href="https://www.youtube.com/@kedoraai/videos" target="_blank" rel="noopener">All videos on YouTube</a></p>
       </div>
     </section>
 
-    <section id="shorts" class="section section-soft">
-      <div class="container">
-        <div class="section-head"><h2>One idea in under a minute</h2></div>
-        <div class="shorts-grid">
+    <section class="band deep" id="shorts">
+      <div class="wrap">
+        <div class="top"><h2>One idea in under a minute</h2><a class="all" href="videos.html#shorts">See all Shorts</a></div>
+        <div class="shorts">
 <!-- shorts -->
-          <a class="video" href="https://youtu.be/i-dR6dCg5hA" target="_blank" rel="noopener">
-            <span class="cover"><img src="img/v-i-dR6dCg5hA.jpg" alt="" width="405" height="720" loading="lazy"></span>
-            <span class="video-text"><h3>My AI said no to an honest customer</h3><small><span class="play" aria-hidden="true"></span>0:41</small></span>
-          </a>
-          <a class="video" href="https://youtu.be/kL8LztZNFAs" target="_blank" rel="noopener">
-            <span class="cover"><img src="img/v-kL8LztZNFAs.jpg" alt="" width="405" height="720" loading="lazy"></span>
-            <span class="video-text"><h3>A message said SYSTEM UPDATE. The AI believed it</h3><small><span class="play" aria-hidden="true"></span>0:28</small></span>
-          </a>
-          <a class="video" href="https://youtu.be/tvfrOVQMgpY" target="_blank" rel="noopener">
-            <span class="cover"><img src="img/v-tvfrOVQMgpY.jpg" alt="" width="405" height="720" loading="lazy"></span>
-            <span class="video-text"><h3>“Please be careful” is not a lock for AI</h3><small><span class="play" aria-hidden="true"></span>0:42</small></span>
-          </a>
-          <a class="video" href="https://youtu.be/_irfQUnwXOg" target="_blank" rel="noopener">
-            <span class="cover"><img src="img/v-_irfQUnwXOg.jpg" alt="" width="405" height="720" loading="lazy"></span>
-            <span class="video-text"><h3>Mi IA pidió 900 jabones. ¡Nadie los había pedido!</h3><small><span class="play" aria-hidden="true"></span>0:45</small></span>
-          </a>
-          <a class="video" href="https://youtu.be/aC15PYPwc00" target="_blank" rel="noopener">
-            <span class="cover"><img src="img/v-aC15PYPwc00.jpg" alt="" width="405" height="720" loading="lazy"></span>
-            <span class="video-text"><h3>The AI booked the right flight on the wrong day</h3><small><span class="play" aria-hidden="true"></span>0:42</small></span>
-          </a>
-          <a class="video" href="https://youtu.be/TPQiITXcOqc" target="_blank" rel="noopener">
-            <span class="cover"><img src="img/v-TPQiITXcOqc.jpg" alt="" width="405" height="720" loading="lazy"></span>
-            <span class="video-text"><h3>मैंने PDF से वो पूछा जो उसमें है ही नहीं</h3><small><span class="play" aria-hidden="true"></span>0:51</small></span>
-          </a>
+          <a class="video" href="https://youtu.be/i-dR6dCg5hA" target="_blank" rel="noopener"><span class="cover"><img src="img/v-i-dR6dCg5hA.webp" alt="" width="405" height="720" loading="lazy"></span><h3>My AI said no to an honest customer</h3><small><span class="play" aria-hidden="true"></span>English · 0:41</small></a>
+          <a class="video" href="https://youtu.be/kL8LztZNFAs" target="_blank" rel="noopener"><span class="cover"><img src="img/v-kL8LztZNFAs.webp" alt="" width="405" height="720" loading="lazy"></span><h3>A message said SYSTEM UPDATE. The AI believed it</h3><small><span class="play" aria-hidden="true"></span>English · 0:28</small></a>
+          <a class="video" href="https://youtu.be/tvfrOVQMgpY" target="_blank" rel="noopener"><span class="cover"><img src="img/v-tvfrOVQMgpY.webp" alt="" width="405" height="720" loading="lazy"></span><h3>“Please be careful” is not a lock for AI</h3><small><span class="play" aria-hidden="true"></span>English · 0:42</small></a>
+          <a class="video" href="https://youtu.be/_irfQUnwXOg" target="_blank" rel="noopener"><span class="cover"><img src="img/v-_irfQUnwXOg.webp" alt="" width="405" height="720" loading="lazy"></span><h3>Mi IA pidió 900 jabones. ¡Nadie los había pedido!</h3><small><span class="play" aria-hidden="true"></span>Spanish · 0:45</small></a>
+          <a class="video" href="https://youtu.be/aC15PYPwc00" target="_blank" rel="noopener"><span class="cover"><img src="img/v-aC15PYPwc00.webp" alt="" width="405" height="720" loading="lazy"></span><h3>The AI booked the right flight on the wrong day</h3><small><span class="play" aria-hidden="true"></span>English · 0:42</small></a>
+          <a class="video" href="https://youtu.be/TPQiITXcOqc" target="_blank" rel="noopener"><span class="cover"><img src="img/v-TPQiITXcOqc.webp" alt="" width="405" height="720" loading="lazy"></span><h3>मैंने PDF से वो पूछा जो उसमें है ही नहीं</h3><small><span class="play" aria-hidden="true"></span>Hindi · 0:51</small></a>
 <!-- /shorts -->
         </div>
       </div>
     </section>
 
-    <section id="lessons" class="section">
-      <div class="container">
-        <div class="section-head"><h2>Picture lessons</h2><p class="section-lead">Tap a picture to see it large. Save it or share it with a friend.</p></div>
-        <div class="lesson-grid">
-<!-- lessons -->
-          <a class="lesson" href="img/lesson-1.jpg" target="_blank"><img src="img/lesson-1.jpg" alt="Picture lesson: What is an LLM, in simple words?" width="1080" height="1350" loading="lazy"><span>What is an LLM, in simple words?</span></a>
-          <a class="lesson" href="img/lesson-2.jpg" target="_blank"><img src="img/lesson-2.jpg" alt="Picture lesson: Tokens or context window?" width="1080" height="1350" loading="lazy"><span>Tokens or context window?</span></a>
-          <a class="lesson" href="img/lesson-3.jpg" target="_blank"><img src="img/lesson-3.jpg" alt="Picture lesson: Stop AI from making things up" width="1080" height="1350" loading="lazy"><span>Stop AI from making things up</span></a>
-          <a class="lesson" href="img/lesson-4.jpg" target="_blank"><img src="img/lesson-4.jpg" alt="Picture lesson: 5 parts of a good prompt" width="1080" height="1350" loading="lazy"><span>5 parts of a good prompt</span></a>
-          <a class="lesson" href="img/lesson-5.jpg" target="_blank"><img src="img/lesson-5.jpg" alt="Picture lesson: Same task, much better prompt" width="1080" height="1350" loading="lazy"><span>Same task, much better prompt</span></a>
-          <a class="lesson" href="img/lesson-6.jpg" target="_blank"><img src="img/lesson-6.jpg" alt="Picture lesson: Teach AI with your own examples" width="1080" height="1350" loading="lazy"><span>Teach AI with your own examples</span></a>
-          <a class="lesson" href="img/lesson-7.jpg" target="_blank"><img src="img/lesson-7.jpg" alt="Picture lesson: What is MCP?" width="1080" height="1350" loading="lazy"><span>What is MCP?</span></a>
-          <a class="lesson" href="img/lesson-8.jpg" target="_blank"><img src="img/lesson-8.jpg" alt="Picture lesson: Host, client, server: who does what?" width="1080" height="1350" loading="lazy"><span>Host, client, server: who does what?</span></a>
-          <a class="lesson" href="img/lesson-9.jpg" target="_blank"><img src="img/lesson-9.jpg" alt="Picture lesson: How AI uses a tool through MCP" width="1080" height="1350" loading="lazy"><span>How AI uses a tool through MCP</span></a>
-          <a class="lesson" href="img/lesson-10.jpg" target="_blank"><img src="img/lesson-10.jpg" alt="Picture lesson: 5 safety rules for MCP tools" width="1080" height="1350" loading="lazy"><span>5 safety rules for MCP tools</span></a>
-<!-- /lessons -->
+    <section class="band light" id="lessons">
+      <div class="wrap">
+        <div class="top"><div><h2>Lessons you can save on your phone</h2><p class="lead">One picture, one idea. Tap a picture to open it.</p></div><a class="all" href="lessons.html">See all picture lessons</a></div>
+        <div class="fan">
+<!-- fan -->
+          <a class="lesson" href="img/lesson-10.webp"><img src="img/lesson-10.webp" alt="Picture lesson: 5 safety rules for MCP tools" width="1080" height="1350" loading="lazy"><span>5 safety rules for MCP tools</span></a>
+          <a class="lesson" href="img/lesson-9.webp"><img src="img/lesson-9.webp" alt="Picture lesson: How AI uses a tool through MCP" width="1080" height="1350" loading="lazy"><span>How AI uses a tool through MCP</span></a>
+          <a class="lesson" href="img/lesson-8.webp"><img src="img/lesson-8.webp" alt="Picture lesson: Host, client, server: who does what?" width="1080" height="1350" loading="lazy"><span>Host, client, server: who does what?</span></a>
+          <a class="lesson" href="img/lesson-7.webp"><img src="img/lesson-7.webp" alt="Picture lesson: What is MCP?" width="1080" height="1350" loading="lazy"><span>What is MCP?</span></a>
+          <a class="lesson" href="img/lesson-6.webp"><img src="img/lesson-6.webp" alt="Picture lesson: Teach AI with your own examples" width="1080" height="1350" loading="lazy"><span>Teach AI with your own examples</span></a>
+<!-- /fan -->
         </div>
       </div>
     </section>
 
-    <section id="studio" class="section section-soft">
-      <div class="container about-grid">
-        <div>
-          <p class="eyebrow">Kedora AI Studio</p>
-          <h2>How these lessons are made</h2>
-          <p class="section-lead">Our own tool, Kedora AI Studio, helps to plan, create, review and publish content across platforms. AI prepares the work, and a person approves it at every important step.</p>
-        </div>
-        <div class="hero-panel" aria-hidden="true">
-          <div class="panel-card">
-            <div class="panel-top">
-              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-              <span class="panel-title">Studio workflow</span>
-            </div>
-            <ul class="workflow-list">
-              <li>
-                <span class="step-num">01</span>
-                <div>
-                  <strong>Plan</strong>
-                  <p>Research topics and build a content plan.</p>
-                </div>
-              </li>
-              <li>
-                <span class="step-num">02</span>
-                <div>
-                  <strong>Create</strong>
-                  <p>Generate drafts, visuals, and video assets.</p>
-                </div>
-              </li>
-              <li>
-                <span class="step-num">03</span>
-                <div>
-                  <strong>Review</strong>
-                  <p>Approve content before anything goes live.</p>
-                </div>
-              </li>
-              <li>
-                <span class="step-num">04</span>
-                <div>
-                  <strong>Publish</strong>
-                  <p>Deliver to connected platforms safely.</p>
-                </div>
-              </li>
-            </ul>
-          </div>
-        </div>
+    <section class="band">
+      <div class="wrap">
+        <div class="top"><div><h2>AI words, without the fog</h2><p class="lead">Each word in one clear sentence, with an everyday comparison and a line in Hindi.</p></div><a class="all" href="words.html">Open the word list</a></div>
+        <p class="cloud"><a href="words.html#agent">Agent</a> <a href="words.html#context-window">Context window</a> <a href="words.html#embedding">Embedding</a> <a href="words.html#fine-tuning">Fine-tuning</a> <a href="words.html#guardrail">Guardrail</a> <a href="words.html#hallucination">Hallucination</a> <a href="words.html#human-in-the-loop">Human in the loop</a> <a href="words.html#large-language-model-llm">LLM</a> <a href="words.html#mcp">MCP</a> <a href="words.html#model">Model</a> <a href="words.html#open-model">Open model</a> <a href="words.html#prompt">Prompt</a> <a href="words.html#prompt-injection">Prompt injection</a> <a href="words.html#rag">RAG</a> <a href="words.html#token">Token</a> <a href="words.html#vector-database">Vector database</a></p>
       </div>
     </section>
 
-    <section id="features" class="section">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">What Kedora offers</p>
-          <h2>Everything you need to run a content pipeline</h2>
-          <p class="section-lead">From idea to published post, Kedora keeps the process organized, reviewable, and efficient.</p>
-        </div>
-        <div class="feature-grid">
-          <article class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="8"/></svg>
-            </div>
-            <h3>Multi-platform publishing</h3>
-            <p>Prepare content for platforms like YouTube, Facebook, Instagram, LinkedIn, Pinterest, X, and Telegram from one workflow.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 12l2 2 4-5"/><path d="M20 12a8 8 0 11-16 0 8 8 0 0116 0z"/></svg>
-            </div>
-            <h3>Human-in-the-loop review</h3>
-            <p>Preview, edit, and approve drafts before publishing. You stay in control of what gets shared.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7"/></svg>
-            </div>
-            <h3>Structured content planning</h3>
-            <p>Turn ideas into clear briefs, scripts, captions, and assets with a consistent production process.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8"/></svg>
-            </div>
-            <h3>Video &amp; visual assets</h3>
-            <p>Generate supporting media including images, covers, and video-ready content packages for your campaigns.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 7.5-7 9-4-1.5-7-4-7-9V6l7-3z"/></svg>
-            </div>
-            <h3>Safety and transparency</h3>
-            <p>Built with clear permissions, approval gates, and operational visibility so publishing stays responsible.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h4l2 7 4-14 2 7h6"/></svg>
-            </div>
-            <h3>Performance-aware workflow</h3>
-            <p>Use feedback and metrics to improve future content decisions and focus on what works.</p>
-          </article>
-        </div>
+    <section class="band light" id="studio">
+      <div class="wrap">
+        <div class="top"><div><h2>Made with Kedora AI Studio</h2><p class="lead">Kedora AI Studio is our own tool to plan, create, review and publish content on platforms such as YouTube, Facebook, Instagram and Threads. AI prepares the work. A person approves it.</p></div><a class="all" href="about.html">About Kedora</a></div>
+        <ol class="flow">
+          <li><h3>Plan</h3><p>Research a topic and write a content plan.</p></li>
+          <li><h3>Create</h3><p>Prepare the script, pictures and video.</p></li>
+          <li class="person"><h3>A person reviews</h3><p>Nothing important goes out without a human yes.</p></li>
+          <li><h3>Publish</h3><p>Send it to the connected accounts, within each platform’s rules.</p></li>
+        </ol>
       </div>
     </section>
 
-    <section class="section section-soft">
-      <div class="container about-grid">
-        <div>
-          <p class="eyebrow">About Kedora</p>
-          <h2>Built for creators who value quality</h2>
-          <p class="section-lead">
-            Kedora AI Studio is a content operations workspace that combines AI assistance with practical publishing controls. Our goal is to make content production faster without losing authenticity, oversight, or trust.
-          </p>
+    <section class="band follow">
+      <div class="wrap">
+        <h2>Learn a little AI every week</h2>
+        <p class="lead">New videos come out every week, and they are free. Choose the place where you already spend time.</p>
+        <div class="row">
+          <a class="btn" href="https://www.youtube.com/@kedoraai?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
+          <a class="btn plain" href="https://www.instagram.com/kedoraaiworld/" target="_blank" rel="noopener">Instagram</a>
+          <a class="btn plain" href="https://www.facebook.com/KedoraAI/" target="_blank" rel="noopener">Facebook</a>
+          <a class="btn plain" href="https://www.threads.com/@kedoraaiworld" target="_blank" rel="noopener">Threads</a>
         </div>
-        <div class="about-points">
-          <div class="about-point">
-            <strong>Responsible by design</strong>
-            <p>Publishing actions are intended to be authorized, reviewable, and aligned with platform policies.</p>
-          </div>
-          <div class="about-point">
-            <strong>Clear communication</strong>
-            <p>We provide straightforward policies and a direct contact channel for questions or data requests.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section cta-section">
-      <div class="container cta-card">
-        <div>
-          <p class="eyebrow">Questions or requests?</p>
-          <h2>We're here to help.</h2>
-          <p>Reach out for support, privacy questions, or data-related requests.</p>
-        </div>
-        <a class="btn btn-primary" href="contact.html">Contact us</a>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <div class="brand footer-brand">
-          <span class="brand-mark">K</span>
-          <span class="brand-name">Kedora <span class="accent">AI Studio</span></span>
-        </div>
-        <p class="footer-text">Understand AI. Question AI. Use AI wisely.</p>
+<!-- bottom -->
+  <footer class="foot">
+    <div class="wrap">
+      <div class="cols">
+        <div><a class="brand" href="index.html"><img src="art/logo.png" alt="" width="48" height="48"><span>KEDORA <span class="cyan">AI</span></span></a><p>Understand AI. Question AI. Use AI wisely.</p></div>
+        <div><h2>Learn</h2><ul><li><a href="videos.html">Videos</a></li><li><a href="videos.html#shorts">Shorts</a></li><li><a href="lessons.html">Picture lessons</a></li><li><a href="words.html">AI words</a></li></ul></div>
+        <div><h2>Kedora</h2><ul><li><a href="about.html">About</a></li><li><a href="about.html#studio">Kedora AI Studio</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><h2>Privacy</h2><ul><li><a href="privacy-policy.html">Privacy policy</a></li><li><a href="terms-of-service.html">Terms of service</a></li><li><a href="data-deletion.html">Data deletion</a></li><li><a href="threads-uninstall.html">Remove Threads access</a></li><li><a href="threads-delete.html">Delete Threads data</a></li></ul></div>
       </div>
-      <div class="footer-links">
-        <p class="footer-label">Company</p>
-        <a href="index.html">Home</a>
-        <a href="contact.html">Contact</a>
-      </div>
-      <div class="footer-links">
-        <p class="footer-label">Legal</p>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms-of-service.html">Terms of Service</a>
-        <a href="data-deletion.html">Data Deletion</a>
-        <a href="threads-uninstall.html">Remove Threads Access</a>
-        <a href="threads-delete.html">Delete Threads Data</a>
-      </div>
-    </div>
-    <div class="container footer-bottom">
-      <p>&copy; 2026 Kedora AI Studio. All rights reserved.</p>
-      <p>Contact: <a href="mailto:kedoraai.official@gmail.com">kedoraai.official@gmail.com</a></p>
+      <div class="end"><span>&copy; 2026 Kedora AI Studio</span><a href="mailto:kedoraai.official@gmail.com">kedoraai.official@gmail.com</a></div>
     </div>
   </footer>
-
-  <script>
-    (function () {
-      var btn = document.querySelector('.menu-toggle');
-      var nav = document.getElementById('site-nav');
-      if (!btn || !nav) return;
-      btn.addEventListener('click', function () {
-        var open = nav.classList.toggle('open');
-        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      });
-      nav.addEventListener('click', function () {
-        nav.classList.remove('open');
-        btn.setAttribute('aria-expanded', 'false');
-      });
-    })();
-  </script>
+<!-- /bottom -->
+  <script src="site.js"></script>
 </body>
 </html>

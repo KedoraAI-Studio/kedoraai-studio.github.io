@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /threads-callback.html
+Sitemap: https://kedoraai-studio.github.io/sitemap.xml
